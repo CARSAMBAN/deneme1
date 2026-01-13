@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STRESTMATİK SEVGİLİM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-wrapper">
+        <!-- ÜST: Butonlar ve Can -->
+        <div class="top-section">
+            <div class="action-buttons">
+                <button class="action-btn" data-action="punch" data-damage="10">
+                    <img src="punch.png" alt="Yumruk">
+                    <span>-10</span>
+                </button>
+                <button class="action-btn" data-action="slap" data-damage="15">
+                    <img src="slap.png" alt="Tokat">
+                    <span>-15</span>
+                </button>
+                <button class="action-btn" data-action="bag" data-damage="5">
+                    <img src="bag.png" alt="Çanta">
+                    <span>-5</span>
+                </button>
+                <button class="action-btn" data-action="kiss" data-damage="-15">
+                    <img src="kiss.png" alt="Öpücük">
+                    <span>+15</span>
+                </button>
+            </div>
+            
+            <div class="health-display">
+                <div class="character-name">METE</div>
+                <div class="hearts"></div>
+                <div class="health-text">CAN: <span id="health">100</span></div>
+            </div>
+        </div>
+        
+        
+<!-- Karakter alanını güncelle -->
+<div class="character-area">
+    <div class="character-wrapper">
+        <!-- Normal karakter -->
+        <img src="mete.png" alt="Karakter" class="character-img" id="character">
+        
+        <!-- Ağlama karakteri -->
+        <img src="cry.png" alt="Ağlayan Karakter" class="character-cry" id="character-cry">
+        
+        <!-- ÖPÜCÜK KARAKTERİ (YENİ) -->
+        <img src="kiss-face.png" alt="Öpücük Karakter" class="character-kiss" id="character-kiss">
+    </div>
+</div>
+        
+        <!-- Hasar Göstergesi -->
+        <div id="damage-popup"></div>
+        
+        <!-- Oyun Bitti -->
+<!-- Oyun Bitti kısmını güncelle -->
+<div id="game-over">
+    <div class="overlay"></div>
+    <div class="message-box">
+        <h2 class="love-title">💖 SENİ SEVİYORUM SEVGİLİM 💖</h2>
+        
+        <div class="apology-message">
+            <p>Seni kırdığımı biliyorum ve bunun ağırlığını her an kalbimde hissediyorum. Amacım asla seni üzmek ya da kaybetme ihtimalini yaşamak değildi. Hatalıydım ve bunu tüm samimiyetimle kabul ediyorum.</p>
+            <p>Keşke zamanı geri alabilsem ve her şeyi daha doğru yapsaydım. Sensiz geçen her an bana ne kadar değerli olduğunu bir kez daha gösterdi.</p>
+            <p>Bana kızgın olman çok doğal ama lütfen kalbinin bir köşesinde bana bir şans daha ver. Değişmek ve seni mutlu etmek için gerçekten hazırım. Seni seviyorum ve affına çok ihtiyacım var. ❤️</p>
+        </div>
+        
+        <div class="video-container">
+            <video id="apology-video" width="360" height="320" 
+                   autoplay muted loop playsinline preload="auto">
+                <source src="video.mp4" type="video/mp4">
+                Tarayıcınız video etiketini desteklemiyor.
+            </video>
+            <div class="video-note">Bizim anılarımız... ❤️</div>
+        </div>
+        
+        <!-- MESAJ TEXTAREA'SINI KALDIRDIK, SADECE BUTON -->
+        <div class="buttons">
+            <button id="send-message" class="btn-forgive">💚 WHATSAPP'TAN AFFET</button>
+            <button id="play-again" class="btn-play">🎮 BİRAZ DAHA STRES AT</button>
+        </div>
+        
+        <!-- FINAL MESSAGE KALDI (WhatsApp feedback için) -->
+        <div id="final-message"></div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
